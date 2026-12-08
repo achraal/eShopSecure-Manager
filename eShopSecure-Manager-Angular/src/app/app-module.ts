@@ -4,11 +4,12 @@ import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { Products } from './ui/products/products';
 import { Customers } from './ui/customers/customers';
+import {provideHttpClient} from '@angular/common/http';
 
 @NgModule({
   declarations: [App, Products, Customers],
   imports: [BrowserModule, AppRoutingModule],
-  providers: [provideBrowserGlobalErrorListeners()],
+  providers: [provideBrowserGlobalErrorListeners(), provideHttpClient()],
   bootstrap: [App],
 })
 export class AppModule {}
