@@ -16,13 +16,15 @@ import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { Products } from './ui/products/products';
 import { Customers } from './ui/customers/customers';
+import { Orders } from './ui/orders/orders';
+import { OrderDetails } from './ui/order-details/order-details';
 
 const localhostCondition = createInterceptorCondition<IncludeBearerTokenCondition>({
   urlPattern: /^(http:\/\/localhost:\d+)(\/.*)?$/i,
 });
 
 @NgModule({
-  declarations: [App, Products, Customers],
+  declarations: [App, Products, Customers, Orders, OrderDetails],
   imports: [BrowserModule, AppRoutingModule],
   providers: [
     provideBrowserGlobalErrorListeners(),
